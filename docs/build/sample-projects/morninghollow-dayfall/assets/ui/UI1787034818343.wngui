@@ -245,8 +245,8 @@
       "type": "Button",
       "parentNodeId": "Overlay_2",
       "displayName": "Button Laser",
-      "localX": 840,
-      "localY": -50,
+      "localX": 324.9579831932773,
+      "localY": -59.07563025210084,
       "width": 100,
       "height": 80,
       "pivotX": 0.5,
@@ -4805,6 +4805,44 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "nodeId": "VirtualJoystick_1",
+      "type": "VirtualJoystick",
+      "parentNodeId": "Overlay_2",
+      "displayName": "Virtual Control 2",
+      "localX": -160,
+      "localY": -70,
+      "width": 280,
+      "height": 280,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visible": true,
+      "locked": false,
+      "horizontalAlignment": "Right",
+      "verticalAlignment": "Center",
+      "anchor": "None",
+      "inputProfile": "Mobile",
+      "leftMargin": 0,
+      "topMargin": 0,
+      "rightMargin": 0,
+      "bottomMargin": 0,
+      "role": "RightStick",
+      "inputChannel": "None",
+      "inputRange": "ZeroToOne",
+      "deadzone": 0.12,
+      "baseColor": [
+        0.1,
+        0.14,
+        0.16,
+        0.42
+      ],
+      "knobColor": [
+        0.68,
+        0.84,
+        0.9,
+        0.42
       ]
     }
   ]
