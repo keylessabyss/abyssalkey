@@ -217,7 +217,7 @@
           "dispatchScope": "Subtree",
           "interval": 0.5,
           "range": 20,
-          "autoUseSkills": true
+          "autoUseSkills": false
         }
       ]
     }
@@ -287,7 +287,7 @@
           "enabled": true,
           "inputChannel": "Input3",
           "deadZone": 0.12,
-          "yawRate": 4
+          "yawRate": 1
         },
         {
           "type": "Pitch",
@@ -295,7 +295,7 @@
           "enabled": true,
           "inputChannel": "Input4",
           "deadZone": 0.12,
-          "pitchRate": 4
+          "pitchRate": 1
         },
         {
           "type": "BarrelRoll",
@@ -460,7 +460,7 @@
           "enabled": true,
           "skillAssetId": "Skill.TargetFracture",
           "inputChannel": "Input6",
-          "anchorNodeId": "HardpointSkill01",
+          "anchorNodeId": null,
           "cooldownMultiplier": 1,
           "cooldownOverride": 0,
           "rangeOverride": 0
@@ -471,7 +471,7 @@
           "enabled": true,
           "skillAssetId": "Skill.AegisField",
           "inputChannel": "Input7",
-          "anchorNodeId": "HardpointSkill02",
+          "anchorNodeId": null,
           "cooldownMultiplier": 1,
           "cooldownOverride": 0,
           "rangeOverride": 0
@@ -482,7 +482,7 @@
           "enabled": true,
           "skillAssetId": "Skill.RepairBeam",
           "inputChannel": "Input8",
-          "anchorNodeId": "HardpointSkill03",
+          "anchorNodeId": null,
           "cooldownMultiplier": 1,
           "cooldownOverride": 0,
           "rangeOverride": 0
@@ -1149,7 +1149,7 @@
       "enabled": true,
       "inputChannel": "Input3",
       "deadZone": 0.12,
-      "yawRate": 4
+      "yawRate": 1
     },
     {
       "type": "Pitch",
@@ -1157,7 +1157,7 @@
       "enabled": true,
       "inputChannel": "Input4",
       "deadZone": 0.12,
-      "pitchRate": 4
+      "pitchRate": 1
     },
     {
       "type": "BarrelRoll",
@@ -1322,7 +1322,7 @@
       "enabled": true,
       "skillAssetId": "Skill.TargetFracture",
       "inputChannel": "Input6",
-      "anchorNodeId": "HardpointSkill01",
+      "anchorNodeId": null,
       "cooldownMultiplier": 1,
       "cooldownOverride": 0,
       "rangeOverride": 0
@@ -1333,7 +1333,7 @@
       "enabled": true,
       "skillAssetId": "Skill.AegisField",
       "inputChannel": "Input7",
-      "anchorNodeId": "HardpointSkill02",
+      "anchorNodeId": null,
       "cooldownMultiplier": 1,
       "cooldownOverride": 0,
       "rangeOverride": 0
@@ -1344,7 +1344,7 @@
       "enabled": true,
       "skillAssetId": "Skill.RepairBeam",
       "inputChannel": "Input8",
-      "anchorNodeId": "HardpointSkill03",
+      "anchorNodeId": null,
       "cooldownMultiplier": 1,
       "cooldownOverride": 0,
       "rangeOverride": 0

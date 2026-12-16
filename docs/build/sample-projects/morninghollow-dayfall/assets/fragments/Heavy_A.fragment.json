@@ -210,7 +210,7 @@
           "dispatchScope": "Subtree",
           "interval": 1,
           "range": 30,
-          "autoUseSkills": true
+          "autoUseSkills": false
         }
       ]
     }
@@ -280,14 +280,14 @@
           "enabled": true,
           "inputChannel": "Input3",
           "deadZone": 0.12,
-          "yawRate": 1.8
+          "yawRate": 0.7
         },
         {
           "type": "Pitch",
           "componentId": "Pitch:c2e91923-88ed-4c3e-9dc2-7feb01d758d0",
           "enabled": true,
           "inputChannel": "Input4",
-          "deadZone": 0.12,
+          "deadZone": 0.7,
           "pitchRate": 1.8
         },
         {
@@ -459,7 +459,7 @@
           "enabled": true,
           "skillAssetId": "Skill.AegisField",
           "inputChannel": "Input6",
-          "anchorNodeId": "HardpointSkill01",
+          "anchorNodeId": null,
           "cooldownMultiplier": 1,
           "cooldownOverride": 0,
           "rangeOverride": 0
@@ -470,7 +470,7 @@
           "enabled": true,
           "skillAssetId": "Skill.RepairBeam",
           "inputChannel": "Input7",
-          "anchorNodeId": "HardpointSkill02",
+          "anchorNodeId": null,
           "cooldownMultiplier": 1,
           "cooldownOverride": 0,
           "rangeOverride": 0
@@ -1065,14 +1065,14 @@
       "enabled": true,
       "inputChannel": "Input3",
       "deadZone": 0.12,
-      "yawRate": 1.8
+      "yawRate": 0.7
     },
     {
       "type": "Pitch",
       "componentId": "Pitch:c2e91923-88ed-4c3e-9dc2-7feb01d758d0",
       "enabled": true,
       "inputChannel": "Input4",
-      "deadZone": 0.12,
+      "deadZone": 0.7,
       "pitchRate": 1.8
     },
     {
@@ -1244,7 +1244,7 @@
       "enabled": true,
       "skillAssetId": "Skill.AegisField",
       "inputChannel": "Input6",
-      "anchorNodeId": "HardpointSkill01",
+      "anchorNodeId": null,
       "cooldownMultiplier": 1,
       "cooldownOverride": 0,
       "rangeOverride": 0
@@ -1255,7 +1255,7 @@
       "enabled": true,
       "skillAssetId": "Skill.RepairBeam",
       "inputChannel": "Input7",
-      "anchorNodeId": "HardpointSkill02",
+      "anchorNodeId": null,
       "cooldownMultiplier": 1,
       "cooldownOverride": 0,
       "rangeOverride": 0
